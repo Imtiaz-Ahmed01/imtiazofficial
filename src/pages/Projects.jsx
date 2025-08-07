@@ -1,7 +1,7 @@
 import React from "react";
-import Project1 from "../assets/projects/Turkey.png";
-import Project2 from "../assets/projects/LuxeShoes.png";
-import Project3 from "../assets/projects/Nextii.png";
+import Project1 from "../assets/Turkey.png";
+import Project2 from "../assets/LuxeShoes.png";
+import Project3 from "../assets/NexTii.png";
 import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const Projects = () => {
   const project = [
@@ -96,7 +96,11 @@ const Projects = () => {
           ))}
         </div>
         <div className="text-center mt-15">
-          <a href="https://github.com/Imtiaz-Ahmed01" target="_blank" className="cosmic-button w-fit flex items-center mx-auto gap-2">
+          <a
+            href="https://github.com/Imtiaz-Ahmed01"
+            target="_blank"
+            className="cosmic-button w-fit flex items-center mx-auto gap-2"
+          >
             Checkout My GitHub <ArrowRight size={16} />
           </a>
         </div>

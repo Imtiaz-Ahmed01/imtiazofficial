@@ -8,7 +8,7 @@ import Skills from "./Skills";
 import Projects from "./Projects";
 import Contact from "./Contact";
 import Footer from "../components/Footer";
-import PopupAlert from "../components/PopupAlert";
+// import PopupAlert from "../components/PopupAlert";
 
 const Home = () => {
   return (
