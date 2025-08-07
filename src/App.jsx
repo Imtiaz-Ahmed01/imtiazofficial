@@ -1,7 +1,5 @@
-import { BrowserRouter as Router } from "react-router-dom";
 import { Toaster } from "react-hot-toast";
-import Routing from "./Router/Routing";
-import Navbar from "./components/Navbar";
+import Routing from "./router/Routing";
 
 function App() {
   return (

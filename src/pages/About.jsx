@@ -1,7 +1,17 @@
 import { Briefcase, Code, User } from "lucide-react";
 import React from "react";
+import cvFile from "../Imtiaz_Ahmed_Cv.pdf";
 
 const About = () => {
+  const downloadCV = () => {
+    const link = document.createElement("a");
+    link.href = cvFile;
+    link.download = "Imtiaz_Ahmed_CV.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
     <section id="about" className="py-24 px-4 relative">
       <div className="container mx-auto max-w-5xl">
@@ -29,8 +39,8 @@ const About = () => {
                 Get In Touch
               </a>
               <a
-                href="#"
-                className="px-6 py-2 rounded-full border border-primary hover:bg-primary/10 transition-colors duration-300"
+                onClick={downloadCV}
+                className="cursor-pointer px-6 py-2 rounded-full border border-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
               </a>
